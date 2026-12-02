@@ -945,7 +945,13 @@ const importedPetProfiles =[
     "cats": "Yes",
     "other": "Unknown",
     "fee": 200,
-    "photos": ["https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/41c18838-2a42-4b2c-adaf-e006d48b6ce1.jpg","https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/0687ef82-8e43-4d2f-84b0-70cacad56508.jpg","https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/36aa19c6-e705-4b68-bb38-2ed8f1a3dad5.jpg","https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/190b3bee-6bec-4279-92dc-64ff72bfc984.jpg","https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/ad4cdc8b-b000-4691-8f35-e04aeffb35f2.jpg"],
+    "photos": [
+      "https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/41c18838-2a42-4b2c-adaf-e006d48b6ce1.jpg",
+      "https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/0687ef82-8e43-4d2f-84b0-70cacad56508.jpg",
+      "https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/36aa19c6-e705-4b68-bb38-2ed8f1a3dad5.jpg",
+      "https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/190b3bee-6bec-4279-92dc-64ff72bfc984.jpg",
+      "https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/ad4cdc8b-b000-4691-8f35-e04aeffb35f2.jpg"
+    ],
     "careKnown": true,
     "bio": "Amber is a rare orange-buff girl tabby with a tiny stubby tail. She came from outdoor life and is still a little shy, but she is learning to feel safe indoors. She will need a patient home that gives her time to adjust; with time, she can become a cuddly companion.",
     "color": "Buff / Tan / Fawn",
@@ -1005,8 +1011,8 @@ const importedPetProfiles =[
   {
     "name": "Destiny",
     "slug": "destiny",
-    "id": "",
-    "url": "",
+    "id": "07630b82-1f3a-4a37-899a-5143dbe71315",
+    "url": "https://www.petfinder.com/cat/destiny-07630b82-1f3a-4a37-899a-5143dbe71315/ca/oakley/no-paws-left-behind-kitty-rescue-ca3018/details/",
     "gender": "Female",
     "age": "",
     "size": "",
@@ -1017,7 +1023,14 @@ const importedPetProfiles =[
     "cats": "Unknown",
     "other": "Unknown",
     "fee": null,
-    "photos": [],
+    "photos": [
+      "https://dbw3zep4prcju.cloudfront.net/animal/07630b82-1f3a-4a37-899a-5143dbe71315/image/93ac1a79-c554-4155-8551-d4d81fabcea1.jpg?versionId=lOdgBHU5l9n2RkFv7fnr_cohG7GVKHBz",
+      "https://dbw3zep4prcju.cloudfront.net/animal/07630b82-1f3a-4a37-899a-5143dbe71315/image/f3d6d854-82d6-4fe1-a46b-b19b7836c55e.jpg?versionId=OR2q0i.xehkgJwEt8NgjjQS2GmrYHZKQ",
+      "https://dbw3zep4prcju.cloudfront.net/animal/07630b82-1f3a-4a37-899a-5143dbe71315/image/bac4a622-bde4-4ffa-af5a-a5f683c3ab46.jpg?versionId=WPONOkeM2_GfYCPWhrfFRnWp66zJPma_",
+      "https://dbw3zep4prcju.cloudfront.net/animal/07630b82-1f3a-4a37-899a-5143dbe71315/image/7c19d307-0ebd-4802-bf90-8443fd6d0bc5.jpg?versionId=sFrSi94joUg1DO0nQ4cPba8p7wLRdjxc",
+      "https://dbw3zep4prcju.cloudfront.net/animal/07630b82-1f3a-4a37-899a-5143dbe71315/image/afaeae9f-90ac-4436-96ad-a2b51387118d.jpg?versionId=PnF.M8OrMzqR1_0n6vYNAsP..NYKKr3L",
+      "https://dbw3zep4prcju.cloudfront.net/animal/07630b82-1f3a-4a37-899a-5143dbe71315/image/1c69b74f-50b1-42ac-a19f-11288eeb57e3.jpg?versionId=gKlg_1Z1RFrcj6SjDfiuBLs_jsJGytqh"
+    ],
     "careKnown": false,
     "bio": "Destiny is bonded with her sister Faith, and they need to be adopted together. Her full personality details and photos are being added.",
     "bondedTo": {
@@ -1067,7 +1080,12 @@ const importedPetProfiles =[
     "cats": "Yes",
     "other": "Unknown",
     "fee": null,
-    "photos": [],
+    "photos": [
+      "https://dbw3zep4prcju.cloudfront.net/animal/2ab812cd-d446-4061-b340-61ff531eda57/image/cfa524ed-17d1-4577-b0d4-63ad6ec192ca.jpg?versionId=p29PuNAtBKC7t4alShXzMxxqG5tLjOS",
+      "https://dbw3zep4prcju.cloudfront.net/animal/2ab812cd-d446-4061-b340-61ff531eda57/image/76dfe259-94c9-4e1d-b6ca-45a847197db7.jpg?versionId=cZ0Qkq30zVZLNUeEBb8yRK4xQl5ruhUI",
+      "https://dbw3zep4prcju.cloudfront.net/animal/2ab812cd-d446-4061-b340-61ff531eda57/image/7dc2367e-d959-4d12-8885-644dd805500a.jpg?versionId=qy0sklE.mgOgvk_4LDVrgwWYpa8mOW1C",
+      "https://dbw3zep4prcju.cloudfront.net/animal/2ab812cd-d446-4061-b340-61ff531eda57/image/aa34ef98-ad50-438f-80a4-07b562fddfb4.jpg?versionId=CLHl8EKly9XgfFaY3aogJDofSIwxh9dY"
+    ],
     "careKnown": false,
     "bio": "Mookii is bonded with his sister, Pandora, and needs to be adopted with her so they can stay together.",
     "bondedTo": {
@@ -1249,8 +1267,8 @@ const importedPetProfiles =[
   {
     "name": "Lucky",
     "slug": "lucky",
-    "id": "",
-    "url": "",
+    "id": "02570f4e-33f1-4942-90bb-66828719ca8d",
+    "url": "https://www.petfinder.com/cat/lucky-02570f4e-33f1-4942-90bb-66828719ca8d/ca/oakley/no-paws-left-behind-kitty-rescue-ca3018/details/",
     "gender": "",
     "age": "Kitten",
     "size": "",
@@ -1261,7 +1279,9 @@ const importedPetProfiles =[
     "cats": "Unknown",
     "other": "Unknown",
     "fee": null,
-    "photos": [],
+    "photos": [
+      "https://image.petfinder.com/files/petfinder-images/pet-listings/75050399/193c1041-4812-4513-9232-854a336b9f31.jpg?versionId=6647524418203251504&width=600&height=400&quality=85"
+    ],
     "careKnown": false,
     "singleCat": true,
     "bio": "Lucky is a rare exception to the usual kitten pairing preference. He is a single kitten who prefers to be the only cat in the home and can be adopted on his own. The general adoption policy still applies where relevant."
