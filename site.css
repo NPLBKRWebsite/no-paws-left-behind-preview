@@ -211,3 +211,24 @@ body.lightboxOpen{overflow:hidden}
 .roleContact{display:inline-block;color:var(--teal);font-size:13px;font-weight:850;margin-top:3px}
 .roleContact:hover{text-decoration:underline}
 @media(max-width:700px){.volunteerRoles{grid-template-columns:1fr;gap:14px}.volunteerRole{padding:22px}}
+
+/* Six compact volunteer choices: three across, two rows, matching the original card design. */
+.volunteerCards{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:1080px;margin:30px auto 0;text-align:left}
+.volunteerCard{display:flex;flex-direction:column;align-items:flex-start;min-height:205px;padding:22px;text-decoration:none;color:inherit;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.volunteerCard:hover{transform:translateY(-3px);box-shadow:0 12px 30px #39202b12;border-color:#f2bfd4}
+.volunteerCard h3{font-size:18px;margin:0 0 8px}
+.volunteerCard p{font-size:13px;line-height:1.55}
+.volunteerCard .number{font-size:11px;margin-bottom:9px}
+.volunteerCard .more{margin-top:auto;padding-top:16px;font-size:12px}
+.fosterVolunteerCard{background:linear-gradient(135deg,#fff7fa,#f1fbf9);border-color:#f3d5e2}
+.volunteerDetail{max-width:850px}
+.volunteerDetailCopy{margin-top:20px;max-width:760px}
+.volunteerDetailCopy h3{font-size:19px;margin:25px 0 8px}
+.volunteerDetailCopy p{color:var(--muted);font-size:15px;line-height:1.75;margin:0 0 16px}
+.volunteerContactPanel{margin-top:42px;padding:26px 30px;border:1px solid #f2d6e2;border-radius:22px;background:linear-gradient(120deg,#fff7fa,#f1fbf9);text-align:center}
+.volunteerContactPanel h3{margin:0 0 8px;font-size:23px}
+.volunteerContactPanel p{max-width:620px;margin:0 auto 18px;color:var(--muted);font-size:14px;line-height:1.65}
+.volunteerBack{margin-top:22px;text-align:center;font-size:13px}
+.volunteerBack a{color:var(--teal);font-weight:800}
+@media(max-width:760px){.volunteerCards{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.volunteerCard{min-height:0;padding:18px}.volunteerCard h3{font-size:16px}}
+@media(max-width:480px){.volunteerCards{grid-template-columns:1fr}.volunteerCard{padding:20px}}
