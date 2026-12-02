@@ -945,7 +945,7 @@ const importedPetProfiles =[
     "cats": "Yes",
     "other": "Unknown",
     "fee": 200,
-    "photos": [],
+    "photos": ["https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/41c18838-2a42-4b2c-adaf-e006d48b6ce1.jpg","https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/0687ef82-8e43-4d2f-84b0-70cacad56508.jpg","https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/36aa19c6-e705-4b68-bb38-2ed8f1a3dad5.jpg","https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/190b3bee-6bec-4279-92dc-64ff72bfc984.jpg","https://dbw3zep4prcju.cloudfront.net/animal/fb62f11b-48e0-4fea-b741-52cd262eb990/image/ad4cdc8b-b000-4691-8f35-e04aeffb35f2.jpg"],
     "careKnown": true,
     "bio": "Amber is a rare orange-buff girl tabby with a tiny stubby tail. She came from outdoor life and is still a little shy, but she is learning to feel safe indoors. She will need a patient home that gives her time to adjust; with time, she can become a cuddly companion.",
     "color": "Buff / Tan / Fawn",
