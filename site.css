@@ -198,3 +198,16 @@ body.lightboxOpen{overflow:hidden}
 .tnrRealityPanel h3{font-size:22px}
 .tnrRealityPanel p{font-size:14px;line-height:1.65}
 @media(max-width:700px){.tnrRealityPanel{padding:23px}}
+
+/* Volunteer opportunity cards and expandable role details */
+.volunteerRoles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;text-align:left;max-width:980px;margin:30px auto 0}
+.volunteerRole{background:#fff;border:1px solid var(--line);border-radius:22px;padding:25px;box-shadow:0 8px 28px #39202b08}
+.volunteerRole h3{font-size:21px;margin:0 0 8px}
+.volunteerRole>p{font-size:14px;color:var(--muted);margin:0 0 15px}
+.volunteerRole details{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin:12px 0}
+.volunteerRole summary{cursor:pointer;font-size:13px;font-weight:850;color:var(--teal)}
+.roleDetails{padding-top:9px}
+.roleDetails p{font-size:13px;line-height:1.65;color:var(--muted);margin:9px 0}
+.roleContact{display:inline-block;color:var(--teal);font-size:13px;font-weight:850;margin-top:3px}
+.roleContact:hover{text-decoration:underline}
+@media(max-width:700px){.volunteerRoles{grid-template-columns:1fr;gap:14px}.volunteerRole{padding:22px}}
