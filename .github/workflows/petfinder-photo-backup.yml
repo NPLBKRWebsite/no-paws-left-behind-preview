@@ -1,0 +1,33 @@
+name: Back up Petfinder photos
+on:
+  push:
+    branches:
+      - preview/kitten-video-folders
+    paths:
+      - .github/workflows/petfinder-photo-backup.yml
+      - scripts/backup-petfinder-photos.mjs
+      - petfinder-photo-manifest.json
+permissions:
+  contents: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: preview/kitten-video-folders
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Download Petfinder photos into the repository
+        run: node scripts/backup-petfinder-photos.mjs
+      - name: Commit successful photo backups
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site.js assets/petfinder
+          if ! git diff --cached --quiet; then
+            git commit -m "Back up Petfinder photos"
+            git push origin HEAD:preview/kitten-video-folders
+          fi
