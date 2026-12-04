@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ff4993">
+<title>Admin Preview | No Paws Left Behind Kitty Rescue</title>
+<link rel="icon" href="https://images.squarespace-cdn.com/content/v1/619eafb3b13f9c13d4144fba/1c3abb52-7921-47a9-a7af-9fb6bb918df5/no%2Bpaws%2Bleft%2Bbehind%2Blogo.jpg">
+<link rel="stylesheet" href="admin-preview.css">
+</head>
+<body>
+<div id="loginScreen" class="login-screen">
+  <div class="login-card">
+    <img class="login-logo" src="https://images.squarespace-cdn.com/content/v1/619eafb3b13f9c13d4144fba/1c3abb52-7921-47a9-a7af-9fb6bb918df5/no%2Bpaws%2Bleft%2Bbehind%2Blogo.jpg" alt="No Paws Left Behind Kitty Rescue">
+    <p class="eyebrow">Website administration</p>
+    <h1>Welcome back.</h1>
+    <p class="muted">A simple place to care for the details behind every happy ending.</p>
+    <label>Email address<input type="email" placeholder="you@example.com" autocomplete="username" disabled></label>
+    <label>Password<input type="password" placeholder="Enter your password" autocomplete="current-password" disabled></label>
+    <button class="primary full" id="signInDemo" type="button">Sign in</button>
+    <div class="demo-note"><strong>Design preview</strong><br>Secure sign-in is not connected yet. Use the preview button to explore the dashboard layout. No password or private information is being collected.</div>
+    <button class="text-button" id="previewDashboard" type="button">Preview the dashboard →</button>
+    <a class="back-link" href="index.html">← Back to public website</a>
+  </div>
+</div>
+<div id="adminApp" class="admin-app" hidden>
+  <aside class="sidebar">
+    <a class="side-brand" href="admin-preview.html"><img src="https://images.squarespace-cdn.com/content/v1/619eafb3b13f9c13d4144fba/1c3abb52-7921-47a9-a7af-9fb6bb918df5/no%2Bpaws%2Bleft%2Bbehind%2Blogo.jpg" alt=""><span>No Paws Left Behind<small>RESCUE ADMIN</small></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <button class="side-link active" data-view="overview"><span>⌂</span> Overview</button>
+    <button class="side-link" data-view="cats"><span>♡</span> Cats</button>
+    <button class="side-link" data-view="events"><span>▦</span> Events</button>
+    <button class="side-link" data-view="fundraisers"><span>✳</span> Fundraisers</button>
+    <button class="side-link" data-view="photos"><span>▧</span> Photos & Content</button>
+    <div class="side-bottom"><div class="preview-chip">PREVIEW MODE</div><a href="index.html">View public website ↗</a><button id="signOutDemo">Return to sign-in</button></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button><div><span class="top-kicker">NO PAWS LEFT BEHIND KITTY RESCUE</span><strong id="topTitle">Overview</strong></div><div class="top-user"><span class="avatar">N</span><span><strong>Rescue Admin</strong><small>Preview account</small></span></div></header>
+    <div class="page-wrap">
+      <div class="preview-banner"><span>✦</span><div><strong>This is a design preview</strong><p>Changes are saved only in this browser for demonstration. Secure accounts and shared, permanent storage will be connected before real use.</p></div></div>
+      <section class="view active" id="view-overview">
+        <div class="page-heading"><div><p class="eyebrow">YOUR RESCUE, AT A GLANCE</p><h1>Good morning!</h1><p>Here’s what’s happening across your website.</p></div><span class="date-pill">Friday, December 4</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-icon pink-icon">♡</div><span>Adoptable cats</span><strong>41</strong><small>From the current Petfinder roster</small></article>
+          <article class="stat-card"><div class="stat-icon teal-icon">▦</div><span>Upcoming events</span><strong>—</strong><small>Event management coming next</small></article>
+          <article class="stat-card"><div class="stat-icon gold-icon">✳</div><span>Active fundraisers</span><strong>—</strong><small>Manage campaigns in one place</small></article>
+          <article class="stat-card"><div class="stat-icon lilac-icon">▧</div><span>Homepage slides</span><strong id="slideCount">4</strong><small>Hand-picked kitten photos</small></article>
+        </div>
+        <div class="content-grid">
+          <article class="content-card"><div class="card-head"><div><p class="eyebrow">HOMEPAGE</p><h2>Featured kitten carousel</h2><p>Choose the photos visitors see first.</p></div><button class="outline-button" data-goto="photos">Manage slides →</button></div><div class="mini-carousel" id="miniCarousel"></div></article>
+          <article class="content-card quick-card"><p class="eyebrow">QUICK ACCESS</p><h2>What would you like to update?</h2><button data-goto="cats">♡ <span>Review cat profiles</span> <b>→</b></button><button data-goto="events">▦ <span>Add an adoption event</span> <b>→</b></button><button data-goto="fundraisers">✳ <span>Update a fundraiser</span> <b>→</b></button><button data-goto="photos">▧ <span>Choose homepage photos</span> <b>→</b></button></article>
+        </div>
+        <article class="content-card next-card"><div><p class="eyebrow">BUILT FOR YOUR TEAM</p><h2>Everything in one simple place.</h2><p>Manage the website without editing code or logging in to GitHub. The next build stages will connect these sections to shared, secure storage.</p></div><div class="next-tiles"><span>Cat profiles</span><span>Adoption events</span><span>Fundraisers</span><span>Photos & pages</span></div></article>
+      </section>
+      <section class="view" id="view-cats"><div class="page-heading"><div><p class="eyebrow">ADOPTION MANAGEMENT</p><h1>Cats</h1><p>Keep an eye on the rescue’s adoptable and adopted cats.</p></div><button class="primary" id="catInfoButton">How cat syncing will work</button></div><article class="content-card"><div class="placeholder-icon">♡</div><h2>Petfinder-connected cat management</h2><p>The goal is to bring the current Petfinder roster into this dashboard automatically, including profile details and locally saved photos. Admins will only need to review exceptions—like a cat disappearing from Petfinder—and enter birthdays or Gotcha Days.</p><ul><li>New and updated Petfinder profiles sync automatically.</li><li>Temporary Petfinder errors never erase saved profiles.</li><li>Missing cats go into a review list instead of being marked adopted.</li><li>Adopted cats stay saved with their photos and Gotcha Day.</li></ul><span class="status-pill">Planned for next stage</span></article></section>
+      <section class="view" id="view-events"><div class="page-heading"><div><p class="eyebrow">OUT IN THE COMMUNITY</p><h1>Events</h1><p>Add adoption events and keep the community informed.</p></div><button class="primary" data-placeholder="Event editor">＋ Add event</button></div><article class="content-card"><div class="placeholder-icon">▦</div><h2>Your events will live here.</h2><p>Create an event with a title, date, time, location, address, photo, and details. Publish it to the public Events page when it’s ready.</p><span class="status-pill">Event editor planned</span></article></section>
+      <section class="view" id="view-fundraisers"><div class="page-heading"><div><p class="eyebrow">SUPPORT THE RESCUE</p><h1>Fundraisers</h1><p>Share current campaigns and keep past fundraisers organized.</p></div><button class="primary" data-placeholder="Fundraiser editor">＋ Add fundraiser</button></div><article class="content-card"><div class="placeholder-icon">✳</div><h2>Fundraising, made easier.</h2><p>Add a fundraiser title, description, dates, goal, photos, donation links, and status. Move finished campaigns into a past fundraisers section without losing their history.</p><span class="status-pill">Fundraiser editor planned</span></article></section>
+      <section class="view" id="view-photos"><div class="page-heading"><div><p class="eyebrow">FIRST IMPRESSIONS</p><h1>Photos & content</h1><p>Choose the photos that welcome people to the homepage.</p></div><button class="primary" id="saveSlides">Save preview changes</button></div>
+        <div class="photo-layout"><article class="content-card"><div class="card-head"><div><p class="eyebrow">HOMEPAGE CAROUSEL</p><h2>Featured kitten photos</h2><p>Pick the photos you love. They’ll rotate automatically on the homepage.</p></div><span class="status-pill">Auto-rotates</span></div><div class="carousel-settings"><label>Change photo every<select id="slideInterval"><option value="3">3 seconds</option><option value="4" selected>4 seconds</option><option value="5">5 seconds</option><option value="6">6 seconds</option><option value="8">8 seconds</option></select></label><label>Carousel style<select id="carouselStyle"><option value="fade">Soft fade</option><option value="slide">Slide transition</option></select></label></div><div class="slide-list" id="slideList"></div><p class="helper-text">Use the arrows to change the order. Uncheck a photo to leave it out of the homepage rotation.</p></article>
+        <article class="content-card live-preview"><p class="eyebrow">LIVE PREVIEW</p><h2>Homepage carousel</h2><div class="preview-frame" id="previewFrame"><img id="previewImage" src="" alt="Selected kitten"><div class="preview-caption"><span>MEET YOUR NEW BEST FRIEND</span><strong id="previewName"></strong></div><div class="preview-controls"><button id="prevSlide" aria-label="Previous photo">‹</button><span id="previewPosition">1 / 4</span><button id="nextSlide" aria-label="Next photo">›</button></div></div><p class="helper-text">This preview uses photos already saved in the rescue’s Petfinder photo folders.</p></article></div>
+        <article class="content-card content-manager"><div class="card-head"><div><p class="eyebrow">MORE WEBSITE CONTENT</p><h2>Photos and page updates</h2><p>Additional editing tools will be added here.</p></div></div><div class="content-options"><div><b>♡ Cat photos</b><small>Organized by each cat’s name</small></div><div><b>▦ Event photos</b><small>Upload photos for adoption events</small></div><div><b>✎ Page content</b><small>Update announcements and text</small></div></div></article>
+      </section>
+    </div>
+  </main>
+</div>
+<script src="admin-preview.js"></script>
+</body></html>
