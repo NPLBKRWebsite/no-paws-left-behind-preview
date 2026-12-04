@@ -1136,16 +1136,16 @@ const importedPetProfiles =[
       "https://dbw3zep4prcju.cloudfront.net/animal/a8c751a2-a5b8-414e-bb90-cb010537d097/image/d8ee0dec-d463-4f43-879e-8cc089c98d50.jpg?versionId=Su_wZkHpc26yVgSC4SL8tClXN5MEofBJ",
       "https://dbw3zep4prcju.cloudfront.net/animal/a8c751a2-a5b8-414e-bb90-cb010537d097/image/381a0360-a1ba-4aa2-9953-c4fff1194a45.jpg?versionId=YJDm5lL21GwSx9xLnxxNtRBg8j.0R0uN"
     ],
-    "bio": "Pandora is a kitten with a heart full of love and paws full of play. She spends her days exploring every nook with her brother Mooki, who gives her courage when she feels shy. Together they chase shadows, pounce on pretend prey, and nap in cozy corners. Pandora and Mooki make a sweet team.",
+    "bio": "Pandora is a kitten with a heart full of love and paws full of play. She spends her days exploring every nook with her brother Mookii, who gives her courage when she feels shy. Together they chase shadows, pounce on pretend prey, and nap in cozy corners. Pandora and Mookii make a sweet team.",
     "bondedTo": {
       "name": "Mookii",
-      "url": "mooki.html"
+      "url": "mookii.html"
     },
     "shyNote": "Pandora is more timid and may need a little extra patience and reassurance as she settles into a new home."
   },
   {
     "name": "Mookii",
-    "slug": "mooki",
+    "slug": "mookii",
     "id": "2ab812cd-d446-4061-b340-61ff531eda57",
     "url": "https://www.petfinder.com/cat/mookii-2ab812cd-d446-4061-b340-61ff531eda57/ca/oakley/no-paws-left-behind-kitty-rescue-ca3018/details/",
     "gender": "Male",
