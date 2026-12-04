@@ -2,21 +2,18 @@ import fs from "node:fs/promises";
 import path from "node:path";
 
 const manifest = JSON.parse(await fs.readFile("petfinder-photo-manifest.json", "utf8"));
-let site = await fs.readFile("site.js", "utf8");
-let changed = false;
+const successful = [];
 let saved = 0, alreadySaved = 0, failed = 0;
+let next = 0;
 
-for (const item of manifest) {
+async function processItem(item) {
   const destination = item.path;
   await fs.mkdir(path.dirname(destination), { recursive: true });
   try {
     await fs.access(destination);
     alreadySaved++;
-    if (site.includes(item.source)) {
-      site = site.split(item.source).join(destination);
-      changed = true;
-    }
-    continue;
+    successful.push(item);
+    return;
   } catch {}
 
   try {
@@ -33,10 +30,7 @@ for (const item of manifest) {
     const bytes = Buffer.from(await response.arrayBuffer());
     if (bytes.length < 1024) throw new Error("Image response was unexpectedly small");
     await fs.writeFile(destination, bytes);
-    if (site.includes(item.source)) {
-      site = site.split(item.source).join(destination);
-      changed = true;
-    }
+    successful.push(item);
     saved++;
   } catch (error) {
     failed++;
@@ -44,5 +38,30 @@ for (const item of manifest) {
   }
 }
 
+async function worker() {
+  while (true) {
+    const index = next++;
+    if (index >= manifest.length) return;
+    await processItem(manifest[index]);
+  }
+}
+
+await Promise.all(Array.from({ length: 5 }, () => worker()));
+
+let site = await fs.readFile("site.js", "utf8");
+let changed = false;
+for (const item of successful) {
+  if (site.includes(item.source)) {
+    site = site.split(item.source).join(item.path);
+    changed = true;
+  }
+}
 if (changed) await fs.writeFile("site.js", site);
-console.log(JSON.stringify({ total: manifest.length, saved, alreadySaved, failed, siteReferencesUpdated: changed }, null, 2));
+
+console.log(JSON.stringify({
+  total: manifest.length,
+  saved,
+  alreadySaved,
+  failed,
+  siteReferencesUpdated: changed
+}, null, 2));
