@@ -28,7 +28,7 @@ $("#nextSlide").addEventListener("click",()=>showSlide(activeIndex+1));
 $("#saveSlides").addEventListener("click",()=>alert("Your choices are saved for this browser preview only. Shared website publishing will be connected after secure admin storage is built."));
 $("#catInfoButton").addEventListener("click",()=>alert("Petfinder syncing and cat review tools are planned for the next development stage."));
 document.querySelectorAll("[data-placeholder]").forEach(el=>el.addEventListener("click",()=>alert(el.dataset.placeholder+" will be added in the next stage.")));
-function changeView(name){document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id==="view-"+name));document.querySelectorAll(".side-link").forEach(b=>b.classList.toggle("active",b.dataset.view===name));const title=name==="photos"?"Photos & Content":name[0].toUpperCase()+name.slice(1);$("#topTitle").textContent=title;$("#sidebar").classList.remove("open");window.scrollTo(0,0)}
+function changeView(name){document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id==="view-"+name));document.querySelectorAll(".side-link").forEach(b=>b.classList.toggle("active",b.dataset.view===name));const title=name==="photos"?"Photos & Content":name[0].toUpperCase()+name.slice(1);$("#topTitle").textContent=title;document.querySelector(".sidebar").classList.remove("open");window.scrollTo(0,0)}
 document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>changeView(b.dataset.view)));
 document.querySelectorAll("[data-goto]").forEach(b=>b.addEventListener("click",()=>changeView(b.dataset.goto)));
 $("#mobileMenu").addEventListener("click",()=>document.querySelector(".sidebar").classList.toggle("open"));
