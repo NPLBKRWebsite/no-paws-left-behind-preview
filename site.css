@@ -400,3 +400,15 @@ body.lightboxOpen{overflow:hidden}
 .annualFundraiserIntro p{max-width:720px;margin:0 auto}
 .yardSaleVisual{margin:18px 0 8px}
 .yardSaleVisual span{animation:none!important;transform:none!important}
+
+
+/* Current fundraiser spotlight and restored animated yard-sale decorations. */
+.currentFundraiserComingSoon{display:flex;align-items:center;gap:22px;max-width:820px;margin:26px auto 0;padding:26px 30px;text-align:left;border:1px solid #f0d8e3;background:linear-gradient(125deg,#fff8fb,#fff 58%,#f0faf8)}
+.currentFundraiserPaws{flex:0 0 72px;width:72px;height:72px;display:grid;place-items:center;border-radius:22px;background:#fff0f6;font-size:37px}
+.currentFundraiserCopy h3{font-size:23px;margin:8px 0}
+.currentFundraiserCopy p{max-width:620px;margin:0;color:var(--muted);font-size:14px;line-height:1.7}
+.currentFundraiserStatus{display:inline-block;padding:6px 11px;border-radius:99px;background:#eaf8f6;color:var(--teal);font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+.yardSaleVisual span{animation:yardBoxFloat 3.2s ease-in-out infinite!important;transform:translateY(0)!important}
+.yardSaleVisual span:nth-child(2){animation-delay:.2s!important}.yardSaleVisual span:nth-child(3){animation-delay:.4s!important}.yardSaleVisual span:nth-child(4){animation-delay:.6s!important}
+@media(max-width:760px){.currentFundraiserComingSoon{padding:21px;align-items:flex-start;gap:15px}.currentFundraiserPaws{flex-basis:54px;width:54px;height:54px;border-radius:17px;font-size:29px}.currentFundraiserCopy h3{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.yardSaleVisual span{animation:none!important}}
