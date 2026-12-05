@@ -318,3 +318,33 @@ body.lightboxOpen{overflow:hidden}
 .fundraiserPastCards .card{padding:28px}
 .fundraiserPastCards .card p{font-size:14px;line-height:1.75}
 @media(max-width:760px){.adoptedGrid{grid-template-columns:1fr;gap:13px}.adoptedCard{grid-template-columns:118px minmax(0,1fr);min-height:132px}.adoptedCardPhoto>img{min-height:132px;max-height:160px}.adoptedCardText{padding:13px 14px}.adoptedCardHeading h3{font-size:18px}.adoptedWallFooter{flex-direction:column;align-items:center}.adoptedWallFooter .btn{width:min(100%,280px);justify-content:center}}
+
+
+/* Fundraiser page: visual-first layout and gentle scroll reveals */
+.eggSteps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0 22px}
+.eggSteps>div{padding:14px 12px;border:1px solid #f0dce5;border-radius:15px;background:#fff}
+.eggSteps span,.onlyPawsMilestones span{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#fff0f6;color:var(--pink);font-size:11px;font-weight:900;margin-bottom:9px}
+.eggSteps strong,.eggSteps small{display:block}.eggSteps strong{font-size:12px;margin-bottom:5px}.eggSteps small{font-size:11px;line-height:1.45;color:var(--muted)}
+.annualFundraiserWrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:35px;align-items:center;max-width:1050px}
+.annualFundraiserWrap h2{margin:5px 0 8px}.annualFundraiserWrap .lead{margin:0;text-align:left}
+.annualFundraiserDropdown{border:1px solid #efd8e3;border-radius:20px;background:#fff;box-shadow:0 10px 28px #39202b08;overflow:hidden}
+.annualFundraiserDropdown summary{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:21px 23px;cursor:pointer;list-style:none;font-weight:850;color:var(--teal)}
+.annualFundraiserDropdown summary::-webkit-details-marker{display:none}.annualPlus{font-size:24px;color:var(--pink);transition:transform .2s}.annualFundraiserDropdown[open] .annualPlus{transform:rotate(45deg)}
+.annualFundraiserOptions{padding:0 20px 18px}.annualFundraiserOptions article{display:grid;grid-template-columns:42px 1fr;gap:13px;padding:15px 3px;border-top:1px solid var(--line)}.annualFundraiserOptions h3{font-size:16px;margin:0 0 5px}.annualFundraiserOptions p{font-size:13px;line-height:1.55;color:var(--muted);margin:0 0 6px}.annualFundraiserOptions a{font-size:12px;font-weight:850;color:var(--teal)}
+.annualMiniIcon{width:38px;height:38px;border-radius:13px;background:#fff0f6;display:grid;place-items:center;color:var(--pink)}
+.supportReveal .supportCard{opacity:0;transform:translateY(24px);transition:opacity .55s ease,transform .55s ease;transition-delay:var(--reveal-delay,0ms)}
+.supportReveal .supportCard.is-visible{opacity:1;transform:translateY(0)}
+.supportCardTag{display:inline-flex;margin-top:13px;padding:7px 10px;border-radius:99px;background:#eef8f6;color:var(--teal);font-size:11px;font-weight:850}
+.onlyPawsFeature{max-width:900px;margin:30px auto 0;padding:30px;text-align:left;border:1px solid #f0d8e3;background:linear-gradient(140deg,#fff8fb,#fff 55%,#f0faf8)}
+.onlyPawsTop{display:flex;justify-content:space-between;gap:25px;align-items:center}.onlyPawsTop h3{font-size:30px;margin:5px 0}.onlyPawsTop p{font-size:14px;color:var(--muted);margin:0;max-width:460px}
+.onlyPawsRaised{flex:0 0 190px;padding:17px;border-radius:18px;background:#fff0f6;text-align:center}.onlyPawsRaised strong,.onlyPawsRaised span{display:block}.onlyPawsRaised strong{font-size:38px;line-height:1;color:#b52e68}.onlyPawsRaised span{font-size:11px;font-weight:800;color:#8e4668;margin-top:6px}
+.onlyPawsProgress{margin:26px 0 20px}.onlyPawsProgressLabels{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:8px}.onlyPawsProgressLabels strong{color:var(--ink)}
+.onlyPawsTrack{height:13px;border-radius:99px;background:#f3e7ed;overflow:hidden}.onlyPawsTrack span{display:block;width:100%;height:100%;border-radius:inherit;background:linear-gradient(90deg,#ff4993,#0b8b8e)}
+.onlyPawsOverGoal{margin-top:7px;color:var(--teal);font-size:12px;font-weight:900;text-align:right}
+.onlyPawsMilestones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.onlyPawsMilestones>div{padding:14px;border:1px solid var(--line);border-radius:15px;background:#fff}.onlyPawsMilestones strong,.onlyPawsMilestones small{display:block}.onlyPawsMilestones strong{font-size:12px;margin-bottom:5px}.onlyPawsMilestones small{font-size:11px;line-height:1.45;color:var(--muted)}
+.onlyPawsThanks{margin-top:20px;padding:17px 19px;border-radius:16px;background:#eef8f6}.onlyPawsThanks strong{color:var(--teal)}.onlyPawsThanks p{font-size:13px;line-height:1.6;color:var(--muted);margin:5px 0 0}
+.fundraiserHelpWrap{max-width:1020px;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;padding:30px;border:1px solid #f0d8e3;border-radius:25px;background:linear-gradient(130deg,#fff8fb,#f1fbf9)}
+.fundraiserHelpIntro h2{font-size:clamp(27px,3vw,36px);margin:8px 0 12px}.fundraiserHelpIntro p{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 18px}
+.fundraiserHelpWays{display:grid;gap:10px}.fundraiserHelpWays>div{display:grid;grid-template-columns:32px 1fr;column-gap:10px;padding:12px 14px;border-radius:14px;background:#ffffffc9}.fundraiserHelpWays span{grid-row:span 2;color:var(--pink);font-size:11px;font-weight:900;padding-top:2px}.fundraiserHelpWays strong{font-size:13px}.fundraiserHelpWays small{font-size:11px;color:var(--muted);margin-top:3px}
+@media(max-width:760px){.eggSteps{grid-template-columns:1fr;gap:8px}.eggSteps>div{display:grid;grid-template-columns:30px 1fr;column-gap:9px;padding:11px}.eggSteps span{grid-row:span 2;margin:0}.eggSteps strong{align-self:end}.annualFundraiserWrap,.fundraiserHelpWrap{grid-template-columns:1fr;gap:18px}.annualFundraiserWrap .lead{text-align:left}.annualFundraiserDropdown summary{padding:18px}.onlyPawsFeature{padding:20px}.onlyPawsTop{align-items:stretch;flex-direction:column;gap:15px}.onlyPawsRaised{flex-basis:auto}.onlyPawsMilestones{grid-template-columns:repeat(2,minmax(0,1fr))}.fundraiserHelpWrap{padding:22px}}
+@media(prefers-reduced-motion:reduce){.supportReveal .supportCard{opacity:1;transform:none;transition:none}}
