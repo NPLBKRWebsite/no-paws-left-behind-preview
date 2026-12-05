@@ -567,3 +567,11 @@ body.lightboxOpen{overflow:hidden}
 @keyframes comingSpark{0%,100%{transform:scale(.9) rotate(-8deg);opacity:.45}50%{transform:scale(1.12) rotate(8deg);opacity:.9}}
 @media(max-width:640px){.eventComingSoonCard{flex-direction:column;align-items:flex-start;gap:22px;border-radius:23px}.eventComingSoonPaw{width:82px;height:82px;flex-basis:82px;border-radius:27px;font-size:40px}.eventComingSoonCopy .btn{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.eventComingSoonPaw{animation:none!important}}
+
+.eventMissedCard{position:relative;display:flex;align-items:center;gap:22px;max-width:1000px;margin:18px auto 0;padding:clamp(23px,4vw,34px);border:1px solid #f1d5df;border-radius:24px;background:linear-gradient(115deg,#fff1f6 0%,#fffafb 58%,#f1f8f7 100%);box-shadow:0 12px 34px #39202b0b}
+.eventMissedMark{display:grid;place-items:center;flex:0 0 58px;width:58px;height:58px;border-radius:20px;background:#ffe1ed;color:#c34c7e;font-size:30px}
+.eventMissedCopy{max-width:680px}
+.eventMissedKicker{display:inline-flex;padding:6px 10px;border-radius:99px;background:#fff;color:#a34a70;font-size:10px;font-weight:900;letter-spacing:.13em}
+.eventMissedCopy h3{margin:10px 0 7px;font-size:clamp(23px,2.8vw,30px);line-height:1.18}
+.eventMissedCopy p{max-width:590px;margin:0 0 16px;color:var(--muted);font-size:14px;line-height:1.7}
+@media(max-width:640px){.eventMissedCard{align-items:flex-start;gap:15px;padding:22px 18px;border-radius:21px}.eventMissedMark{flex-basis:48px;width:48px;height:48px;border-radius:16px;font-size:25px}.eventMissedCopy .btn{width:100%;justify-content:center}}
