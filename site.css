@@ -357,3 +357,29 @@ body.lightboxOpen{overflow:hidden}
 .fundraiserHelpActions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:flex-start}
 .fundraiserHelpActions .btn{min-width:190px;justify-content:center}
 @media(max-width:760px){.fundraiserHelpActions{display:grid;grid-template-columns:1fr}.fundraiserHelpActions .btn{width:100%}}
+
+
+/* Annual fundraiser accordions: each item opens independently and can remain open beside the other. */
+.annualFundraiserAccordion{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.annualFundraiserDropdown{border:1px solid rgba(11,139,142,.18);border-radius:20px;background:#fff;box-shadow:0 8px 24px rgba(22,56,58,.06);overflow:hidden}
+.annualFundraiserDropdown summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px;cursor:pointer;font-weight:750;color:var(--ink);font-size:16px}
+.annualFundraiserDropdown summary::-webkit-details-marker{display:none}
+.annualFundraiserDropdown summary>span:first-child{display:flex;align-items:center;gap:12px}
+.annualFundraiserDropdown[open] summary{border-bottom:1px solid var(--line);background:#fff9fc}
+.annualFundraiserDropdown[open] .annualPlus{transform:rotate(45deg)}
+.annualPlus{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff0f6;color:var(--teal);font-size:22px;transition:transform .25s ease}
+.annualExpandedContent{padding:22px 24px 24px;animation:annualReveal .28s ease both}
+.annualExpandedContent h3{margin:5px 0 10px}
+.annualExpandedContent p{line-height:1.65}
+.annualExpandedContent .eggSteps{margin:18px 0}
+.annualMiniIcon{display:inline-grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border-radius:12px;background:#f1fbfa;font-size:21px}
+.yardSaleVisual{display:flex;align-items:center;gap:12px;margin:18px 0}
+.yardSaleVisual span{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#f5f0fb;font-size:23px;animation:yardBoxFloat 3.2s ease-in-out infinite}
+.yardSaleVisual span:nth-child(2){animation-delay:.2s}.yardSaleVisual span:nth-child(3){animation-delay:.4s}.yardSaleVisual span:nth-child(4){animation-delay:.6s}
+@keyframes annualReveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes yardBoxFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(-2deg)}}
+.onlyPawsAnimatedTrack{overflow:hidden}
+.onlyPawsAnimatedTrack>span{display:block;width:100%;transform:scaleX(0);transform-origin:left;animation:onlyPawsFill 1.7s cubic-bezier(.2,.75,.25,1) .25s forwards}
+@keyframes onlyPawsFill{to{transform:scaleX(1)}}
+@media(max-width:760px){.annualFundraiserAccordion{grid-template-columns:1fr}.annualFundraiserDropdown summary{padding:16px}.annualExpandedContent{padding:18px}}
+@media(prefers-reduced-motion:reduce){.yardSaleVisual span,.annualExpandedContent,.onlyPawsAnimatedTrack>span{animation:none!important;transform:none!important}}
