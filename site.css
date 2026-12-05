@@ -567,3 +567,31 @@ body.lightboxOpen{overflow:hidden}
 @keyframes comingSpark{0%,100%{transform:scale(.9) rotate(-8deg);opacity:.45}50%{transform:scale(1.12) rotate(8deg);opacity:.9}}
 @media(max-width:640px){.eventComingSoonCard{flex-direction:column;align-items:flex-start;gap:22px;border-radius:23px}.eventComingSoonPaw{width:82px;height:82px;flex-basis:82px;border-radius:27px;font-size:40px}.eventComingSoonCopy .btn{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.eventComingSoonPaw{animation:none!important}}
+
+/* Reusable special-event spotlight: a distinct, polished look for one-off rescue experiences. */
+.specialEventCard{display:grid;grid-template-columns:minmax(245px,.78fr) minmax(0,1.5fr);max-width:1000px;margin:0 auto;overflow:hidden;border:1px solid #e9dff0;border-radius:28px;background:#fff;box-shadow:0 18px 48px #39202b10}
+.specialEventArt{position:relative;min-height:390px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(circle at 20% 18%,#fff9 0 3%,transparent 3.5%),radial-gradient(circle at 82% 76%,#fff9 0 5%,transparent 5.5%),linear-gradient(155deg,#f4eafa 0%,#fce8ef 53%,#e8f5f1 100%)}
+.specialEventIllustration{position:relative;width:190px;height:190px;display:grid;place-items:center}
+.yogaSun{position:absolute;top:0;right:14px;color:#c58eaa;font-size:78px;line-height:1;opacity:.8}
+.yogaMat{position:absolute;bottom:26px;width:172px;height:38px;border:5px solid #fff;background:linear-gradient(90deg,#c9b6dc,#e8bfd0);border-radius:50%;transform:rotate(-9deg);box-shadow:0 12px 24px #876b8b20}
+.yogaCat{position:relative;z-index:1;margin-top:-12px;font-size:100px;filter:drop-shadow(0 9px 5px #71536b20);transform:rotate(-5deg)}
+.specialEventArtLabel{margin-top:12px;color:#78617f;font-size:10px;font-weight:900;letter-spacing:.2em}
+.specialEventSpark{position:absolute;color:#b18bb4;font-size:30px}
+.specialSparkOne{top:15%;left:15%}.specialSparkTwo{right:13%;bottom:19%;font-size:24px}
+.specialEventContent{padding:clamp(25px,4vw,42px)}
+.specialEventEyebrow{display:flex;align-items:center;gap:8px;color:#9470a1;font-size:10px;font-weight:900;letter-spacing:.16em}
+.specialEventEyebrow span{font-size:18px}
+.specialEventContent h3{margin:10px 0 8px;font-family:Georgia,serif;font-size:clamp(34px,4vw,48px);font-weight:500;letter-spacing:-.03em;color:#5c4667}
+.specialEventLead{max-width:650px;margin:0;color:#755d7d;font-size:17px;font-weight:750;line-height:1.55}
+.specialEventDescription{max-width:650px;margin:12px 0 0;color:var(--muted);font-size:14px;line-height:1.75}
+.specialEventFacts{display:grid;grid-template-columns:1fr 1.25fr;gap:11px;margin:23px 0}
+.specialEventFacts>div{display:grid;grid-template-columns:34px 1fr;align-content:start;column-gap:10px;padding:15px;border:1px solid #eee5f1;border-radius:16px;background:#fcf9fd}
+.specialFactIcon{grid-row:1/4;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#f1eafa;font-size:20px}
+.specialEventFacts small{font-size:9px;font-weight:900;letter-spacing:.14em;color:#9470a1}
+.specialEventFacts strong{margin-top:3px;font-size:13px;line-height:1.4;color:var(--ink)}
+.specialEventFacts>div>span:last-child{margin-top:4px;color:var(--muted);font-size:11px;line-height:1.5;overflow-wrap:anywhere}
+.specialEventFacts em{display:inline-block;margin-left:4px;color:#a17891;font-size:9px;font-style:normal;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+.specialEventActions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.specialEventActions>span{color:var(--muted);font-size:11px}
+@media(max-width:760px){.specialEventCard{grid-template-columns:1fr;border-radius:23px}.specialEventArt{min-height:220px}.specialEventIllustration{height:145px;width:170px}.yogaCat{font-size:78px}.yogaMat{width:145px;bottom:17px}.yogaSun{font-size:62px}.specialEventContent{padding:23px 19px}.specialEventFacts{grid-template-columns:1fr}.specialEventActions{align-items:stretch;flex-direction:column}.specialEventActions .btn{width:100%;justify-content:center}.specialEventActions>span{text-align:center}}
+@media(prefers-reduced-motion:reduce){.specialEventCard *{scroll-behavior:auto}}
