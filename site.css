@@ -392,3 +392,11 @@ body.lightboxOpen{overflow:hidden}
 .onlyPawsAnimatedTrack.is-in-view>span{animation:onlyPawsFill 2.35s cubic-bezier(.2,.75,.25,1) .12s forwards}
 .annualFundraiserIntro h2{font-size:clamp(30px,3.5vw,42px);margin:8px 0 14px}
 .annualFundraiserIntro p{font-size:15px;line-height:1.8;color:var(--muted);margin:0;max-width:520px}
+
+
+/* Annual fundraiser intro now stands on its own without the pink feature tile. */
+.fundraiserFeature{display:block;max-width:850px;margin:0 auto}
+.annualFundraiserIntro{max-width:760px;margin:0 auto;text-align:center;padding:8px 0 2px}
+.annualFundraiserIntro p{max-width:720px;margin:0 auto}
+.yardSaleVisual{margin:18px 0 8px}
+.yardSaleVisual span{animation:none!important;transform:none!important}
