@@ -563,10 +563,7 @@ body.lightboxOpen{overflow:hidden}
 .eventComingSoonCopy p{max-width:620px;color:var(--muted);font-size:15px;line-height:1.75;margin:0 0 10px}
 .eventComingSoonCopy .eventComingSoonStay{font-weight:750;color:#55434c;margin-bottom:20px}
 .eventComingSoonFine{display:block;margin-top:11px;color:var(--muted);font-size:11px}
-.eventComingSoonSpark{position:absolute;color:#e9a0bf;opacity:.65}
-.eventComingSoonSparkOne{top:24px;right:34px;font-size:28px;animation:comingSpark 3s ease-in-out infinite}
-.eventComingSoonSparkTwo{right:12%;bottom:20px;font-size:30px;animation:comingSpark 3.8s ease-in-out infinite reverse}
 @keyframes comingPawFloat{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-7px) rotate(-4deg)}}
 @keyframes comingSpark{0%,100%{transform:scale(.9) rotate(-8deg);opacity:.45}50%{transform:scale(1.12) rotate(8deg);opacity:.9}}
-@media(max-width:640px){.eventComingSoonCard{flex-direction:column;align-items:flex-start;gap:22px;border-radius:23px}.eventComingSoonPaw{width:82px;height:82px;flex-basis:82px;border-radius:27px;font-size:40px}.eventComingSoonCopy .btn{width:100%;justify-content:center}.eventComingSoonSparkOne{top:20px;right:22px}}
-@media(prefers-reduced-motion:reduce){.eventComingSoonPaw,.eventComingSoonSpark{animation:none!important}}
+@media(max-width:640px){.eventComingSoonCard{flex-direction:column;align-items:flex-start;gap:22px;border-radius:23px}.eventComingSoonPaw{width:82px;height:82px;flex-basis:82px;border-radius:27px;font-size:40px}.eventComingSoonCopy .btn{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.eventComingSoonPaw{animation:none!important}}
