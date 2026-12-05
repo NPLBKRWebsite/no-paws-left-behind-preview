@@ -348,3 +348,12 @@ body.lightboxOpen{overflow:hidden}
 .fundraiserHelpWays{display:grid;gap:10px}.fundraiserHelpWays>div{display:grid;grid-template-columns:32px 1fr;column-gap:10px;padding:12px 14px;border-radius:14px;background:#ffffffc9}.fundraiserHelpWays span{grid-row:span 2;color:var(--pink);font-size:11px;font-weight:900;padding-top:2px}.fundraiserHelpWays strong{font-size:13px}.fundraiserHelpWays small{font-size:11px;color:var(--muted);margin-top:3px}
 @media(max-width:760px){.eggSteps{grid-template-columns:1fr;gap:8px}.eggSteps>div{display:grid;grid-template-columns:30px 1fr;column-gap:9px;padding:11px}.eggSteps span{grid-row:span 2;margin:0}.eggSteps strong{align-self:end}.annualFundraiserWrap,.fundraiserHelpWrap{grid-template-columns:1fr;gap:18px}.annualFundraiserWrap .lead{text-align:left}.annualFundraiserDropdown summary{padding:18px}.onlyPawsFeature{padding:20px}.onlyPawsTop{align-items:stretch;flex-direction:column;gap:15px}.onlyPawsRaised{flex-basis:auto}.onlyPawsMilestones{grid-template-columns:repeat(2,minmax(0,1fr))}.fundraiserHelpWrap{padding:22px}}
 @media(prefers-reduced-motion:reduce){.supportReveal .supportCard{opacity:1;transform:none;transition:none}}
+
+
+/* Fundraiser refinements: tuck annual traditions into the Egg My Yard feature and simplify the final choices. */
+#egg-my-yard .annualFundraiserDropdown{margin-top:22px}
+#egg-my-yard .annualFundraiserDropdown summary{font-size:14px}
+#egg-my-yard .annualFundraiserOptions{background:#fff}
+.fundraiserHelpActions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:flex-start}
+.fundraiserHelpActions .btn{min-width:190px;justify-content:center}
+@media(max-width:760px){.fundraiserHelpActions{display:grid;grid-template-columns:1fr}.fundraiserHelpActions .btn{width:100%}}
