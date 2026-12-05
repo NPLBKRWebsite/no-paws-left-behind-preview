@@ -42,6 +42,8 @@ if(page==="fundraisers"){
  const dialog=document.getElementById("eggMyYardUpdateDialog");
  const open=document.getElementById("eggMyYardUpdateOpen");
  const close=document.getElementById("eggMyYardUpdateClose");
+ const accordionOpen=document.getElementById("eggMyYardAccordionUpdate");
+ if(accordionOpen&&open)accordionOpen.addEventListener("click",()=>open.click());
  if(dialog&&open&&close){
   open.addEventListener("click",()=>{
    const distance=document.getElementById("eggMyYardDistance");
