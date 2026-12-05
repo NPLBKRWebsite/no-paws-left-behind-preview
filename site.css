@@ -294,3 +294,27 @@ body.lightboxOpen{overflow:hidden}
 .catCardPhotoMissing{border-radius:0;min-height:0}
 @media(max-width:760px){.adoptedGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.adoptedCardText{padding:14px 10px}.adoptedCardText h3{font-size:16px}}
 @media(max-width:430px){.adoptedGrid{grid-template-columns:1fr}}
+
+/* Adopted kitten profiles: compact portrait at left, celebration details at right. */
+.adoptedGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:1050px;margin:30px auto 0;padding:0;background:transparent;border:0;text-align:left}
+.adoptedCard{display:grid;grid-template-columns:148px minmax(0,1fr);align-items:stretch;min-height:154px;overflow:hidden;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:0 8px 26px #39202b08}
+.adoptedCardPhoto{min-width:0;background:#f8edf2}
+.adoptedCardPhoto>img{display:block;width:100%;height:100%;min-height:154px;max-height:190px;object-fit:cover}
+.adoptedCardPhoto .catCardPhotoMissing{height:100%;min-height:154px}
+.adoptedCardText{padding:17px 18px;text-align:left;display:flex;flex-direction:column;justify-content:center;gap:7px}
+.adoptedCardHeading h3{font-size:20px;margin:0 0 4px}
+.adoptedFamily{display:block;color:var(--teal);font-size:12px;font-weight:800}
+.adoptedDetails{display:flex;flex-wrap:wrap;gap:7px 18px;margin:4px 0 0}
+.adoptedDetails div{min-width:75px}
+.adoptedDetails dt{font-size:10px;font-weight:850;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.adoptedDetails dd{font-size:12px;font-weight:750;margin:2px 0 0;color:var(--ink)}
+.adoptedCelebration{margin-top:6px;padding:7px 9px;border-radius:10px;background:#fff0f6;color:#b52e68;font-size:12px;font-weight:900;text-align:center}
+.birthdayCelebration{background:#eaf8f6;color:#087477}
+.adoptedWallFooter{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.fundraiserUpdateCta{max-width:760px;margin:30px auto 0;padding:25px 28px;border:1px solid #f0d8e3;border-radius:22px;background:linear-gradient(120deg,#fff8fb,#f1fbf9);text-align:center}
+.fundraiserUpdateCta h3{font-size:22px;margin:0 0 8px}
+.fundraiserUpdateCta p{max-width:560px;margin:0 auto 17px;color:var(--muted);font-size:14px;line-height:1.65}
+.fundraiserPastCards{max-width:850px}
+.fundraiserPastCards .card{padding:28px}
+.fundraiserPastCards .card p{font-size:14px;line-height:1.75}
+@media(max-width:760px){.adoptedGrid{grid-template-columns:1fr;gap:13px}.adoptedCard{grid-template-columns:118px minmax(0,1fr);min-height:132px}.adoptedCardPhoto>img{min-height:132px;max-height:160px}.adoptedCardText{padding:13px 14px}.adoptedCardHeading h3{font-size:18px}.adoptedWallFooter{flex-direction:column;align-items:center}.adoptedWallFooter .btn{width:min(100%,280px);justify-content:center}}
