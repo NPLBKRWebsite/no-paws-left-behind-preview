@@ -723,3 +723,95 @@ body.lightboxOpen{overflow:hidden}
  .homeMeetCatsCta{animation:none}
  .storyWay,.storyWaysCta,.peopleCard,.pathwayCard,.volunteerRoleCard{transition:none}
 }
+
+
+/* Homepage refinements: clearer pink-first actions and a more compact story flow. */
+.homeMeetCatsCta{animation:meetCatsFloat 3.4s ease-in-out infinite}
+.homeMeetCatsCta span{display:none!important}
+.homeGetInvolvedCta{margin-top:3px;box-shadow:0 8px 20px #0b8b8e22}
+.hero .actions{align-items:flex-start;flex-direction:column;gap:12px}
+.homeGetInvolvedCta:hover{transform:translateY(-3px);box-shadow:0 12px 24px #0b8b8e30}
+
+/* Volunteer opportunities: the action link belongs to the card, not pasted underneath it. */
+.volunteerRoleBody{padding:0 20px 22px;border-top:1px solid #f0e8ed}
+.volunteerRoleBody>p{margin:15px 0;color:var(--muted);font-size:13px;line-height:1.75}
+.roleMiniSteps{display:grid;gap:8px;margin:14px 0 17px}
+.roleMiniSteps>div{display:grid;grid-template-columns:95px 1fr;gap:10px;align-items:start;padding:11px 12px;border-radius:13px;background:linear-gradient(100deg,#fff2f7,#f4faf8)}
+.roleMiniSteps b{color:#b53872;font-size:11px;letter-spacing:.04em}
+.roleMiniSteps span{color:var(--muted);font-size:12px;line-height:1.55}
+.roleAction{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 15px;border:1px solid #f0c7d9;border-radius:13px;background:#fff7fa;color:#a72d66;font-size:12px;font-weight:850;text-decoration:none;transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.roleAction span{font-size:19px;transition:transform .2s ease}
+.roleAction:hover{transform:translateY(-2px);background:#ffedf4;box-shadow:0 8px 18px #ff49991a}
+.roleAction:hover span{transform:translateX(4px)}
+
+/* Interactive volunteer detail pages. */
+.volunteerTimeline{display:grid;gap:13px;max-width:900px;margin:30px auto}
+.volunteerPhase{overflow:hidden;border:1px solid #ecdde5;border-radius:20px;background:#fff;box-shadow:0 9px 24px #39202b08;transition:border-color .2s ease,box-shadow .2s ease}
+.volunteerPhase[open]{border-color:#edb5ce;box-shadow:0 14px 30px #ff499914}
+.volunteerPhase summary{display:grid;grid-template-columns:52px minmax(0,1fr) 28px;align-items:center;gap:15px;padding:20px;cursor:pointer;list-style:none}
+.volunteerPhase summary::-webkit-details-marker{display:none}
+.phaseIcon{display:grid;place-items:center;width:50px;height:50px;border-radius:17px;background:#fff0f6;color:#b73573;font-size:25px}
+.volunteerPhase:nth-child(2) .phaseIcon{background:#eaf7f4;color:#087b7c}
+.volunteerPhase:nth-child(3) .phaseIcon{background:#f2edf8;color:#8b6ba0}
+.volunteerPhase summary small,.volunteerPhase summary strong,.volunteerPhase summary em{display:block}
+.volunteerPhase summary small{margin-bottom:4px;color:var(--teal);font-size:9px;font-weight:900;letter-spacing:.15em}
+.volunteerPhase summary strong{font-size:17px;line-height:1.3}
+.volunteerPhase summary em{margin-top:5px;color:var(--muted);font-size:12px;font-style:normal;line-height:1.5}
+.phasePlus{color:var(--teal);font-size:25px;transition:transform .25s ease}
+.volunteerPhase[open] .phasePlus{transform:rotate(45deg)}
+.phaseBody{padding:0 24px 20px 87px;border-top:1px solid #f1e9ed}
+.phaseBody ul{margin:14px 0 0;padding-left:19px;color:var(--muted);font-size:13px;line-height:1.8}
+.volunteerOptionGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;max-width:930px;margin:30px auto}
+.volunteerOptionGrid article,.fosterTypeCard,.fosterCareCard{padding:23px;border:1px solid #eee1e8;border-radius:20px;background:#fff;box-shadow:0 10px 25px #39202b08;transition:transform .25s ease,box-shadow .25s ease}
+.volunteerOptionGrid article:hover,.fosterTypeCard:hover,.fosterCareCard:hover{transform:translateY(-4px);box-shadow:0 16px 32px #39202b11}
+.volunteerOptionGrid article>span,.fosterTypeCard>span{display:grid;place-items:center;width:48px;height:48px;margin-bottom:13px;border-radius:16px;background:#fff0f6;color:#b73573;font-size:25px}
+.volunteerOptionGrid article:nth-child(2n)>span{background:#eaf7f4;color:#087b7c}
+.volunteerOptionGrid h3,.fosterTypeCard h3,.fosterCareCard h3{margin:0 0 8px;font-size:18px}
+.volunteerOptionGrid p,.fosterTypeCard p,.fosterCareCard p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+.volunteerPromptPanel{max-width:900px;margin:24px auto;padding:25px;border:1px solid #efd3e0;border-radius:21px;background:linear-gradient(120deg,#fff4f8,#fff 55%,#f0faf7)}
+.volunteerPromptPanel h3{margin:0 0 8px;font-size:20px}
+.volunteerPromptPanel p{margin:8px 0 0;color:var(--muted);font-size:13px;line-height:1.75}
+.volunteerContactPanel{max-width:900px;margin:26px auto 0;padding:25px;border:1px solid #f0d8e4;border-radius:21px;background:linear-gradient(135deg,#fff7fa,#fff 65%,#f2faf8);box-shadow:0 12px 28px #39202b08}
+.volunteerContactPanel h3{margin:0 0 7px;font-size:21px}
+.volunteerContactPanel p{margin:0 0 16px;color:var(--muted);font-size:13px;line-height:1.7}
+.volunteerBack{margin-top:24px;text-align:center}
+.volunteerBack a{color:var(--teal);font-size:13px;font-weight:850;text-decoration:none}
+.volunteerBack a:hover{text-decoration:underline}
+
+/* Foster guide: substantial, warm, easy-to-scan sections. */
+.fosterTypeGrid,.fosterCareGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:30px 0}
+.fosterTypeCard{padding:20px}
+.fosterTypeCard>span{width:43px;height:43px;font-size:22px}
+.fosterWelcomePanel{display:flex;align-items:center;justify-content:space-between;gap:25px;margin-top:24px;padding:26px;border:1px solid #efcbdc;border-radius:22px;background:linear-gradient(120deg,#fff1f7,#fff 60%,#eef9f6)}
+.fosterWelcomePanel h3{margin:4px 0 8px;font-size:22px}
+.fosterWelcomePanel p{max-width:700px;margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+.fosterCareGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fosterCareCard{position:relative;padding:24px 24px 24px 86px}
+.fosterCareIcon{position:absolute;left:23px;top:23px;display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:#fff0f6;color:#b73573;font-size:24px}
+.fosterCareCard:nth-child(2n) .fosterCareIcon{background:#eaf7f4;color:#087b7c}
+.fosterReminder,.fosterShyNote,.fosterHomeReality{max-width:940px;margin:20px auto 0;padding:21px 24px;border-left:4px solid var(--teal);border-radius:0 16px 16px 0;background:#eff8f5}
+.fosterReminder strong,.fosterShyNote strong{display:block;margin-bottom:5px}
+.fosterReminder p,.fosterShyNote p,.fosterHomeReality p{margin:0;color:var(--muted);font-size:13px;line-height:1.75}
+.fosterJourney{max-width:920px;margin:32px auto;display:grid;gap:13px}
+.fosterJourneyStep{display:grid;grid-template-columns:54px minmax(0,1fr);gap:16px;padding:21px;border:1px solid #eee1e8;border-radius:19px;background:#fff;box-shadow:0 8px 22px #39202b07}
+.fosterStepNumber{display:grid;place-items:center;width:48px;height:48px;border-radius:16px;background:#fff0f6;color:#b73573;font-family:Georgia,serif;font-size:22px}
+.fosterJourneyStep:nth-child(2n) .fosterStepNumber{background:#eaf7f4;color:#087b7c}
+.fosterJourneyStep h3{margin:1px 0 7px;font-size:18px}
+.fosterJourneyStep p{margin:0 0 8px;color:var(--muted);font-size:13px;line-height:1.75}
+.fosterJourneyStep p:last-child{margin-bottom:0}
+.fosterShyNote{border-left-color:#d77ba5;background:#fff2f7;margin-top:22px}
+.fosterSupportGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:30px 0}
+.fosterSupportGrid article{padding:24px;border:1px solid #e6eeeb;border-radius:20px;background:#fff;box-shadow:0 9px 24px #39202b08}
+.fosterSupportGrid article>span{display:grid;place-items:center;width:47px;height:47px;margin-bottom:13px;border-radius:15px;background:#eaf7f4;font-size:23px}
+.fosterSupportGrid h3{margin:0 0 8px;font-size:18px}
+.fosterSupportGrid p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+.fosterHomeReality{border-left-color:#e6a3c0;background:#fff6fa}
+.fosterHomeReality h3{margin:0 0 7px}
+.fosterApplyGrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:30px;align-items:center}
+.fosterOtherWays{padding:27px;border:1px solid #dcece7;border-radius:22px;background:linear-gradient(145deg,#eff9f6,#fff)}
+.fosterOtherWays h3{margin:7px 0 9px;font-size:22px}
+.fosterOtherWays p{color:var(--muted);font-size:13px;line-height:1.7}
+@media(max-width:850px){.fosterTypeGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fosterSupportGrid{grid-template-columns:1fr}}
+@media(max-width:760px){.roleMiniSteps>div{grid-template-columns:1fr;gap:3px}.volunteerPhase summary{grid-template-columns:43px minmax(0,1fr) 22px;gap:10px;padding:16px}.phaseIcon{width:42px;height:42px;border-radius:14px}.phaseBody{padding:0 17px 17px 68px}.volunteerOptionGrid,.fosterCareGrid{grid-template-columns:1fr}.fosterTypeGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.fosterTypeCard{padding:16px}.fosterWelcomePanel{align-items:stretch;flex-direction:column;padding:21px}.fosterWelcomePanel .btn{width:100%;justify-content:center}.fosterCareCard{padding:20px 18px 20px 76px}.fosterCareIcon{left:17px;top:20px;width:42px;height:42px}.fosterJourneyStep{grid-template-columns:43px minmax(0,1fr);gap:11px;padding:16px}.fosterStepNumber{width:40px;height:40px;border-radius:13px}.fosterApplyGrid{grid-template-columns:1fr}.volunteerContactPanel,.volunteerPromptPanel{padding:21px}}
+@media(max-width:430px){.fosterTypeGrid{grid-template-columns:1fr}.volunteerPhase summary em{font-size:11px}.phaseBody{padding-left:62px}}
+@media(prefers-reduced-motion:reduce){.roleAction,.volunteerOptionGrid article,.fosterTypeCard,.fosterCareCard{transition:none}}
