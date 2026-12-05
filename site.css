@@ -595,3 +595,15 @@ body.lightboxOpen{overflow:hidden}
 .specialEventActions>span{color:var(--muted);font-size:11px}
 @media(max-width:760px){.specialEventCard{grid-template-columns:1fr;border-radius:23px}.specialEventArt{min-height:220px}.specialEventIllustration{height:145px;width:170px}.yogaCat{font-size:78px}.yogaMat{width:145px;bottom:17px}.yogaSun{font-size:62px}.specialEventContent{padding:23px 19px}.specialEventFacts{grid-template-columns:1fr}.specialEventActions{align-items:stretch;flex-direction:column}.specialEventActions .btn{width:100%;justify-content:center}.specialEventActions>span{text-align:center}}
 @media(prefers-reduced-motion:reduce){.specialEventCard *{scroll-behavior:auto}}
+
+
+/* Neutral blank-slate version of the reusable special-event card. */
+.specialTemplateHeader{margin-top:48px!important}
+.specialEventBlank{border-color:#e5e9e7;background:linear-gradient(120deg,#fff 0%,#fffdfd 58%,#f7fbfa 100%)}
+.specialEventBlankArt{background:radial-gradient(circle at 20% 18%,#fff9 0 3%,transparent 3.5%),radial-gradient(circle at 82% 76%,#fff9 0 5%,transparent 5.5%),linear-gradient(155deg,#f2edf7 0%,#f8eef2 53%,#eaf5f2 100%)}
+.specialEventBlankShape{position:absolute;top:4px;right:18px;color:#b69ac0;font-size:82px;line-height:1}
+.specialEventBlankPaw{position:relative;z-index:1;display:grid;place-items:center;width:116px;height:116px;border:1px solid #fff;border-radius:34px;background:#ffffffb8;color:#977da4;font-size:62px;box-shadow:0 14px 34px #78647a18;transform:rotate(-7deg)}
+.specialEventBlank .specialEventContent h3{color:#554b5c}
+.specialEventBlank .specialEventLead{color:#6d6372}
+.specialEventBlank .specialEventDescription{color:#77727b}
+@media(max-width:760px){.specialEventBlankPaw{width:92px;height:92px;border-radius:28px;font-size:50px}.specialEventBlankShape{font-size:65px}}
