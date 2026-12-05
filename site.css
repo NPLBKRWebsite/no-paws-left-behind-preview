@@ -383,3 +383,12 @@ body.lightboxOpen{overflow:hidden}
 @keyframes onlyPawsFill{to{transform:scaleX(1)}}
 @media(max-width:760px){.annualFundraiserAccordion{grid-template-columns:1fr}.annualFundraiserDropdown summary{padding:16px}.annualExpandedContent{padding:18px}}
 @media(prefers-reduced-motion:reduce){.yardSaleVisual span,.annualExpandedContent,.onlyPawsAnimatedTrack>span{animation:none!important;transform:none!important}}
+
+
+/* Slower scroll-triggered reveals for the fundraiser page. */
+.supportReveal .supportCard{transition-duration:1.05s;transition-timing-function:cubic-bezier(.2,.7,.2,1)}
+.supportReveal .supportCard.is-visible{transition-delay:var(--reveal-delay,0ms)}
+.onlyPawsAnimatedTrack>span{animation:none}
+.onlyPawsAnimatedTrack.is-in-view>span{animation:onlyPawsFill 2.35s cubic-bezier(.2,.75,.25,1) .12s forwards}
+.annualFundraiserIntro h2{font-size:clamp(30px,3.5vw,42px);margin:8px 0 14px}
+.annualFundraiserIntro p{font-size:15px;line-height:1.8;color:var(--muted);margin:0;max-width:520px}
