@@ -845,3 +845,15 @@ body.lightboxOpen{overflow:hidden}
 .storyWaysPanel.is-visible .storyWay:nth-child(2) strong{animation:storyWordPop .7s .2s both}
 .storyWaysPanel.is-visible .storyWay:nth-child(3) strong{animation:storyWordPop .7s .32s both}
 .storyWaysPanel.is-visible .storyWay:nth-child(4) strong{animation:storyWordPop .7s .44s both}
+
+/* Longer, scroll-triggered lift for the four homepage pathways. */
+.storyWay:nth-child(1) strong,.storyWay:nth-child(2) strong,.storyWay:nth-child(3) strong,.storyWay:nth-child(4) strong{animation:none}
+.storyWaysPanel.is-visible .storyWay:nth-child(1) strong{animation:storyWordPop 1.15s .08s both}
+.storyWaysPanel.is-visible .storyWay:nth-child(2) strong{animation:storyWordPop 1.15s .34s both}
+.storyWaysPanel.is-visible .storyWay:nth-child(3) strong{animation:storyWordPop 1.15s .60s both}
+.storyWaysPanel.is-visible .storyWay:nth-child(4) strong{animation:storyWordPop 1.15s .86s both}
+@keyframes storyWordPop{0%{opacity:.25;transform:translateY(15px) scale(.94)}58%{opacity:1;transform:translateY(-5px) scale(1.045)}78%{transform:translateY(2px) scale(.99)}100%{opacity:1;transform:translateY(0) scale(1)}}
+.fosterCaregiverInviteCentered{justify-content:center;text-align:center;margin-left:auto;margin-right:auto;max-width:820px}
+.fosterCaregiverInviteCentered>div{max-width:620px;margin:0 auto}
+.fosterCaregiverInviteCentered .btn{margin-top:17px}
+.fosterCaregiverInviteCentered p{max-width:590px;margin-left:auto;margin-right:auto}
