@@ -607,3 +607,119 @@ body.lightboxOpen{overflow:hidden}
 .specialEventBlank .specialEventLead{color:#6d6372}
 .specialEventBlank .specialEventDescription{color:#77727b}
 @media(max-width:760px){.specialEventBlankPaw{width:92px;height:92px;border-radius:28px;font-size:50px}.specialEventBlankShape{font-size:65px}}
+
+
+/* More lively storytelling and scroll-led discovery */
+.scrollReveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms)}
+.scrollReveal.is-visible{opacity:1;transform:translateY(0)}
+.homeMeetCatsCta{position:relative;box-shadow:0 9px 22px #ff499933;animation:meetCatsFloat 3.4s ease-in-out infinite}
+.homeMeetCatsCta span{display:inline-block;margin-left:5px;transition:transform .25s ease}
+.homeMeetCatsCta:hover{animation-play-state:paused;transform:translateY(-3px);box-shadow:0 13px 26px #ff499944}
+.homeMeetCatsCta:hover span{transform:translate(3px,-2px)}
+@keyframes meetCatsFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.homeStorySplit{align-items:stretch;gap:clamp(30px,5vw,64px)}
+.homeStorySplit>div:first-child{align-self:center}
+.storyWaysPanel{width:100%;max-width:510px;margin-left:auto;padding:clamp(22px,3vw,32px);border:1px solid #f0dce5;border-radius:25px;background:linear-gradient(145deg,#fff9fc 0%,#fff 52%,#f1faf8 100%);box-shadow:0 16px 42px #39202b0c;text-align:left}
+.storyWaysTop{display:flex;align-items:center;gap:15px;margin-bottom:18px}
+.storyWaysPaw{display:grid;place-items:center;flex:0 0 52px;width:52px;height:52px;border-radius:17px;background:linear-gradient(145deg,#ffe5f0,#e5f5f2);font-size:27px}
+.storyWaysTop .eyebrow{margin-bottom:4px}
+.storyWaysTop h3{margin:0;font-size:22px;line-height:1.2}
+.storyWayList{display:grid;gap:9px}
+.storyWay{display:grid;grid-template-columns:40px minmax(0,1fr) 22px;align-items:center;gap:12px;padding:12px 13px;border:1px solid #f0e7eb;border-radius:15px;background:#ffffffd9;color:var(--ink);text-decoration:none;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.storyWay:hover{transform:translateX(4px);border-color:#f2b8d1;box-shadow:0 7px 18px #39202b0b}
+.storyWayIcon{display:grid;place-items:center;width:38px;height:38px;border-radius:13px;background:#fff0f6;color:#bf3975;font-size:21px}
+.storyWay:nth-child(2) .storyWayIcon{background:#eaf7f4;color:#087b7c}
+.storyWay:nth-child(3) .storyWayIcon{background:#f2edf8;color:#8b6ba0}
+.storyWay:nth-child(4) .storyWayIcon{background:#eef6e9;color:#62844f}
+.storyWay strong,.storyWay small{display:block}
+.storyWay strong{font-size:14px}
+.storyWay small{margin-top:2px;color:var(--muted);font-size:11px;line-height:1.4}
+.storyWayArrow{color:var(--teal);font-size:17px;font-weight:900;transition:transform .2s ease}
+.storyWay:hover .storyWayArrow{transform:translate(3px,-2px)}
+.storyWaysCta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:17px;padding:13px 15px;border-radius:14px;background:var(--teal);color:#fff;font-size:13px;font-weight:850;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.storyWaysCta:hover{transform:translateY(-2px);box-shadow:0 9px 20px #0b8b8e30}
+.storyWaysCta span{font-size:18px}
+.aboutHowPanel{position:relative;overflow:hidden;padding:32px;border:1px solid #e6eeeb;border-radius:24px;background:linear-gradient(145deg,#f1faf7,#fff 68%);box-shadow:0 12px 35px #183b370b}
+.aboutHowIcon{display:grid;place-items:center;width:58px;height:58px;margin-bottom:20px;border-radius:19px;background:#dff2ed;color:var(--teal);font-size:30px}
+.aboutHowPanel h3{font-size:24px;line-height:1.25;margin:7px 0 12px}
+.peopleGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;max-width:1050px;margin:32px auto 0;text-align:left}
+.peopleCard{overflow:hidden;border:1px solid #e9e8e5;border-radius:20px;background:#fff;box-shadow:0 10px 28px #39202b08;transition:transform .25s ease,box-shadow .25s ease}
+.peopleCard:hover{transform:translateY(-4px);box-shadow:0 16px 34px #39202b12}
+.peopleCard summary{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-height:174px;padding:22px;cursor:pointer;list-style:none}
+.peopleCard summary::-webkit-details-marker{display:none}
+.peopleIcon{display:grid;place-items:center;width:43px;height:43px;margin-bottom:8px;border-radius:14px;background:#fff0f6;color:#bd3973;font-size:23px}
+.peopleCard:nth-child(2) .peopleIcon{background:#f2edf8;color:#8a6c9d}
+.peopleCard:nth-child(3) .peopleIcon{background:#eaf7f4;color:#087b7c}
+.peopleCard summary strong{font-size:18px}
+.peopleCard summary small{color:var(--muted);font-size:12px}
+.peoplePlus{position:absolute;right:20px;top:20px;color:var(--teal);font-size:23px;transition:transform .25s ease}
+.peopleCard[open] .peoplePlus{transform:rotate(45deg)}
+.peopleBody{padding:0 22px 22px;border-top:1px solid #f0ecee}
+.peopleBody p{margin:15px 0 10px;color:var(--muted);font-size:13px;line-height:1.7}
+.fosterSpotlightSection{background:linear-gradient(180deg,#fff 0%,#fff8fb 100%)}
+.fosterSpotlightGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.fosterSpotlight{padding:26px;border:1px solid #f0dce5;border-radius:22px;background:#fff;box-shadow:0 12px 30px #39202b09}
+.fosterSpotlightAvatar{display:grid;place-items:center;width:68px;height:68px;margin-bottom:17px;border:1px solid #f4dce7;border-radius:23px;background:linear-gradient(145deg,#ffeaf3,#e8f6f2);color:#a64a78;font-size:32px}
+.fosterSpotlightLabel{color:#a34b78;font-size:9px;font-weight:900;letter-spacing:.16em}
+.fosterSpotlight h3{margin:8px 0 12px;font-size:21px}
+.fosterSpotlightStat{display:inline-block;margin:0 0 12px;padding:8px 11px;border-radius:99px;background:#eaf7f4;color:#087477;font-size:12px}
+.fosterSpotlightStat strong{font-size:15px}
+.fosterSpotlightBio{color:var(--muted);font-size:13px;line-height:1.7}
+.fosterSpotlightNote{background:linear-gradient(145deg,#f7f1fa,#fff 70%,#f0f9f6)}
+.fosterSpotlightFootnote{margin:18px auto 0;color:var(--muted);font-size:11px;text-align:center}
+.pathwayGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:1000px;margin:32px auto 0;text-align:left}
+.pathwayCard{position:relative;overflow:hidden;border:1px solid #eee3e9;border-radius:21px;background:#fff;box-shadow:0 9px 25px #39202b08;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.pathwayCard:hover{transform:translateY(-3px);border-color:#efc5d7;box-shadow:0 15px 32px #39202b10}
+.pathwayCard summary{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-height:190px;padding:24px;cursor:pointer;list-style:none}
+.pathwayCard summary::-webkit-details-marker{display:none}
+.pathwayIcon{display:grid;place-items:center;width:48px;height:48px;margin-bottom:5px;border-radius:16px;background:#fff0f6;color:#c13d78;font-size:26px}
+.pathwayCard:nth-child(2) .pathwayIcon{background:#eaf7f4;color:#087b7c}
+.pathwayCard:nth-child(3) .pathwayIcon{background:#f2edf8;color:#8b6ba0}
+.pathwayCard:nth-child(4) .pathwayIcon{background:#eef6e9;color:#62844f}
+.pathwayNumber{color:var(--teal);font-size:9px;font-weight:900;letter-spacing:.15em}
+.pathwayCard summary strong{max-width:85%;font-size:19px;line-height:1.25}
+.pathwayHint{color:var(--muted);font-size:12px;line-height:1.45}
+.pathwayToggle{position:absolute;right:22px;top:22px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#f4f8f6;color:var(--teal);font-size:22px;transition:transform .25s ease,background .25s ease}
+.pathwayCard[open] .pathwayToggle{transform:rotate(45deg);background:#e4f3ef}
+.pathwayBody{padding:0 24px 24px;border-top:1px solid #f1ebee}
+.pathwayBody p{margin:15px 0 17px;color:var(--muted);font-size:13px;line-height:1.7}
+.volunteerRoleGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:1000px;margin:30px auto 0;text-align:left}
+.volunteerRoleCard{overflow:hidden;border:1px solid #e9e7e6;border-radius:18px;background:#fff;box-shadow:0 8px 22px #39202b08;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.volunteerRoleCard:hover{transform:translateY(-3px);border-color:#edc3d5;box-shadow:0 14px 28px #39202b0d}
+.volunteerRoleCard summary{display:grid;grid-template-columns:48px minmax(0,1fr) 28px;align-items:center;gap:13px;padding:20px;cursor:pointer;list-style:none}
+.volunteerRoleCard summary::-webkit-details-marker{display:none}
+.volunteerRoleNum{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:#fff0f6;color:#b93572;font-family:Georgia,serif;font-size:21px}
+.volunteerRoleCard:nth-child(2n) .volunteerRoleNum{background:#eaf7f4;color:#087b7c}
+.volunteerRoleCard summary small,.volunteerRoleCard summary strong{display:block}
+.volunteerRoleCard summary small{margin-bottom:5px;color:var(--teal);font-size:9px;font-weight:900;letter-spacing:.13em}
+.volunteerRoleCard summary strong{font-size:15px;line-height:1.35}
+.volunteerRoleToggle{color:var(--teal);font-size:23px;transition:transform .25s ease}
+.volunteerRoleCard[open] .volunteerRoleToggle{transform:rotate(45deg)}
+.volunteerRoleBody{padding:0 20px 20px 81px;border-top:1px solid #f0ecee}
+.volunteerRoleBody p{margin:14px 0 10px;color:var(--muted);font-size:13px;line-height:1.7}
+.contactMessagePanel{padding:28px;border:1px solid #e6eeeb;border-radius:22px;background:linear-gradient(145deg,#f4faf8,#fff 70%)}
+.contactMessagePanel h3{margin-top:0;font-size:23px}
+.contactMessageGroup{padding:14px 0;border-bottom:1px solid #e8efec}
+.contactMessageGroup strong{color:var(--teal);font-size:13px}
+.contactMessageGroup ul{margin:8px 0 0;padding-left:19px;color:var(--muted);font-size:13px;line-height:1.65}
+.contactMessagePanel .btn{margin-top:19px}
+@media(max-width:760px){
+ .peopleGrid,.fosterSpotlightGrid,.pathwayGrid,.volunteerRoleGrid{grid-template-columns:1fr}
+ .peopleCard summary{min-height:0}
+ .fosterSpotlight{padding:22px}
+ .pathwayCard summary{min-height:0;padding:21px}
+ .pathwayCard summary strong{font-size:18px}
+ .volunteerRoleCard summary{padding:16px;grid-template-columns:42px minmax(0,1fr) 24px;gap:10px}
+ .volunteerRoleNum{width:40px;height:40px;border-radius:13px}
+ .volunteerRoleBody{padding:0 17px 18px 68px}
+ .storyWaysPanel{margin:25px 0 0}
+ .storyWaysTop h3{font-size:20px}
+ .storyWay{padding:11px 10px;grid-template-columns:36px minmax(0,1fr) 18px;gap:9px}
+ .storyWayIcon{width:35px;height:35px}
+ .contactMessagePanel{padding:22px}
+}
+@media(prefers-reduced-motion:reduce){
+ .scrollReveal{opacity:1;transform:none;transition:none}
+ .homeMeetCatsCta{animation:none}
+ .storyWay,.storyWaysCta,.peopleCard,.pathwayCard,.volunteerRoleCard{transition:none}
+}
