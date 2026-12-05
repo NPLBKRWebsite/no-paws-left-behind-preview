@@ -838,3 +838,10 @@ body.lightboxOpen{overflow:hidden}
 .tnrStepCard h3{margin:0 0 8px;font-size:18px}.tnrBenefitCard{background:linear-gradient(145deg,#fff5f9,#fff)}.tnrBenefitCard strong{display:block;margin-bottom:6px}.tnrCallout{padding:24px;border-radius:22px;background:linear-gradient(120deg,#eef9f6,#fff 55%,#fff1f7);border:1px solid #dceee8}
 @media(max-width:760px){.fosterCaregiverInvite{align-items:stretch;flex-direction:column}.fosterCaregiverInvite .btn{width:100%;justify-content:center}.fosterMemberGrid,.tnrIntroGrid,.tnrStepsGrid,.tnrBenefitsGrid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.storyWay strong{animation:none!important}.scrollReveal{opacity:1;transform:none;transition:none}.volunteerPhase[open] .phaseBody{animation:none}}
+
+/* Trigger the homepage story labels when the panel itself scrolls into view. */
+.storyWay:nth-child(1) strong,.storyWay:nth-child(2) strong,.storyWay:nth-child(3) strong,.storyWay:nth-child(4) strong{animation:none}
+.storyWaysPanel.is-visible .storyWay:nth-child(1) strong{animation:storyWordPop .7s .08s both}
+.storyWaysPanel.is-visible .storyWay:nth-child(2) strong{animation:storyWordPop .7s .2s both}
+.storyWaysPanel.is-visible .storyWay:nth-child(3) strong{animation:storyWordPop .7s .32s both}
+.storyWaysPanel.is-visible .storyWay:nth-child(4) strong{animation:storyWordPop .7s .44s both}
