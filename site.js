@@ -109,7 +109,7 @@ if(["home","involved","volunteerOpportunities","about","foster","fosterCaregiver
   const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
    if(entry.isIntersecting){entry.target.classList.add("is-visible");revealObserver.unobserve(entry.target);}
   }),{threshold:.12,rootMargin:"0px 0px -6% 0px"});
-  revealItems.forEach((item,index)=>{item.style.setProperty("--reveal-delay",(index%3*110)+"ms");revealObserver.observe(item);});
+  revealItems.forEach((item,index)=>{item.classList.add("scrollReveal");item.style.setProperty("--reveal-delay",(index%3*110)+"ms");revealObserver.observe(item);});
  }else revealItems.forEach(item=>item.classList.add("is-visible"));
 }
 document.getElementById("menu").addEventListener("click",()=>document.getElementById("navlinks").classList.toggle("open"));
