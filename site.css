@@ -552,3 +552,21 @@ body.lightboxOpen{overflow:hidden}
  .eventDisclosureBody p{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){.eventScheduleGrid .eventLocation{opacity:1;transform:none;transition:none}}
+
+
+/* Adoption events: friendly between-event Coming Soon card. */
+.eventComingSoonCard{position:relative;display:flex;align-items:center;gap:clamp(22px,4vw,48px);max-width:1000px;margin:0 auto;padding:clamp(26px,5vw,52px);overflow:hidden;border:1px solid #efd9e4;border-radius:28px;background:linear-gradient(120deg,#fff8fb 0%,#fff 52%,#eff9f7 100%);box-shadow:0 18px 48px #39202b10}
+.eventComingSoonPaw{display:grid;place-items:center;flex:0 0 112px;width:112px;height:112px;border-radius:36px;background:linear-gradient(145deg,#ffe7f1,#e5f5f2);font-size:54px;transform:rotate(-8deg);animation:comingPawFloat 3.6s ease-in-out infinite}
+.eventComingSoonCopy{position:relative;z-index:1;max-width:660px}
+.eventComingSoonKicker{display:inline-flex;padding:7px 11px;border-radius:99px;background:#e8f7f4;color:#087477;font-size:10px;font-weight:900;letter-spacing:.15em}
+.eventComingSoonCopy h3{margin:13px 0 10px;font-size:clamp(25px,3.2vw,36px);line-height:1.16}
+.eventComingSoonCopy p{max-width:620px;color:var(--muted);font-size:15px;line-height:1.75;margin:0 0 10px}
+.eventComingSoonCopy .eventComingSoonStay{font-weight:750;color:#55434c;margin-bottom:20px}
+.eventComingSoonFine{display:block;margin-top:11px;color:var(--muted);font-size:11px}
+.eventComingSoonSpark{position:absolute;color:#e9a0bf;opacity:.65}
+.eventComingSoonSparkOne{top:24px;right:34px;font-size:28px;animation:comingSpark 3s ease-in-out infinite}
+.eventComingSoonSparkTwo{right:12%;bottom:20px;font-size:30px;animation:comingSpark 3.8s ease-in-out infinite reverse}
+@keyframes comingPawFloat{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-7px) rotate(-4deg)}}
+@keyframes comingSpark{0%,100%{transform:scale(.9) rotate(-8deg);opacity:.45}50%{transform:scale(1.12) rotate(8deg);opacity:.9}}
+@media(max-width:640px){.eventComingSoonCard{flex-direction:column;align-items:flex-start;gap:22px;border-radius:23px}.eventComingSoonPaw{width:82px;height:82px;flex-basis:82px;border-radius:27px;font-size:40px}.eventComingSoonCopy .btn{width:100%;justify-content:center}.eventComingSoonSparkOne{top:20px;right:22px}}
+@media(prefers-reduced-motion:reduce){.eventComingSoonPaw,.eventComingSoonSpark{animation:none!important}}
