@@ -408,7 +408,7 @@ body.lightboxOpen{overflow:hidden}
 .currentFundraiserCopy h3{font-size:23px;margin:8px 0}
 .currentFundraiserCopy p{max-width:620px;margin:0;color:var(--muted);font-size:14px;line-height:1.7}
 .currentFundraiserStatus{display:inline-block;padding:6px 11px;border-radius:99px;background:#eaf8f6;color:var(--teal);font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
-.yardSaleVisual span{animation:yardBoxFloat 3.2s ease-in-out infinite!important;transform:translateY(0)!important}
+.yardSaleVisual span{animation:yardBoxFloat 3.2s ease-in-out infinite!important}
 .yardSaleVisual span:nth-child(2){animation-delay:.2s!important}.yardSaleVisual span:nth-child(3){animation-delay:.4s!important}.yardSaleVisual span:nth-child(4){animation-delay:.6s!important}
 @media(max-width:760px){.currentFundraiserComingSoon{padding:21px;align-items:flex-start;gap:15px}.currentFundraiserPaws{flex-basis:54px;width:54px;height:54px;border-radius:17px;font-size:29px}.currentFundraiserCopy h3{font-size:20px}}
 @media(prefers-reduced-motion:reduce){.yardSaleVisual span{animation:none!important}}
